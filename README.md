@@ -8,16 +8,22 @@ Primera estructura visual creada. Todavía no es una tienda funcional: no proces
 
 ## Estructura
 
-- `index.html` — portada y contenido inicial.
+- `index.html` — portada.
+- `tienda/` — índice de categorías.
+- `nosotras/` — historia e inspiración.
+- `envios/` — información nacional e internacional.
+- `cuidado/` — guía de cuidado de tejidos.
+- `preguntas-frecuentes/` — consultas habituales.
+- `contacto/` — canales de contacto.
 - `assets/css/styles.css` — identidad visual y responsive.
 - `assets/js/main.js` — navegación móvil.
 
 ## Próximos pasos
 
 1. Revisar fotografía y recursos originales de la marca.
-2. Definir paleta y tipografías a partir de esos recursos.
-3. Reemplazar las composiciones gráficas provisionales por imágenes reales.
-4. Construir categorías y fichas de producto con contenido verificado.
+2. Reemplazar las composiciones gráficas provisionales por imágenes reales.
+3. Construir fichas de producto con fotografías, descripciones y datos vigentes.
+4. Revisar políticas de cambios y devoluciones en su versión oficial.
 5. Validar navegación y versión móvil antes de conectar cualquier funcionalidad de tienda.
 
 La tienda oficial continúa en https://schefferlii.com/ y no se modifica desde este repositorio.
