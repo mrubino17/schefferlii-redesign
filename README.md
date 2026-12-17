@@ -13,6 +13,7 @@ Primera estructura visual creada. Todavía no es una tienda funcional: no proces
 - `nosotras/` — historia e inspiración.
 - `envios/` — información nacional e internacional.
 - `cuidado/` — guía de cuidado de tejidos.
+- `cambios/` — resumen de la política de cambios y devoluciones.
 - `preguntas-frecuentes/` — consultas habituales.
 - `contacto/` — canales de contacto.
 - `assets/css/styles.css` — identidad visual y responsive.
