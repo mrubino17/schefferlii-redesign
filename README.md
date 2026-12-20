@@ -1,30 +1,33 @@
-# Schefferlii — Rediseño
+# HEBRA — Estudio de punto
 
-Prototipo visual independiente para explorar una evolución de la tienda Schefferlii. El objetivo es conservar su identidad artesanal y hacer que la experiencia se sienta más cuidada, clara y editorial.
+Identidad conceptual independiente desarrollada como demo de portfolio. HEBRA explora el universo del punto y los objetos textiles desde una dirección visual editorial, contemporánea y artesanal.
 
-## Estado
+## Qué incluye
 
-Primera estructura visual creada. Todavía no es una tienda funcional: no procesa pedidos, no tiene carrito ni sincronización con WooCommerce. Los enlaces comerciales apuntan temporalmente al sitio oficial.
+- Portada editorial responsive.
+- Colección conceptual de seis piezas: Nudo, Trama, Sur, Orilla, Bruma y Raíz.
+- Páginas de estudio, materiales, cuidados y contacto.
+- Navegación móvil accesible.
+- Rutas anteriores redirigidas a las nuevas secciones.
+- Textos e identidad originales para HEBRA.
+
+## Estado del proyecto
+
+HEBRA es una marca conceptual y una demo de diseño web. Las seis piezas son exploraciones visuales, no productos disponibles para la venta. No hay carrito, checkout, inventario ni formularios conectados.
+
+Las fotografías se cargan desde Unsplash y se usan como referencias editoriales. Antes de una publicación comercial deberán sustituirse por fotografía propia con derechos y licencias verificados.
 
 ## Estructura
 
 - `index.html` — portada.
-- `tienda/` — índice de categorías.
-- `nosotras/` — historia e inspiración.
-- `envios/` — información nacional e internacional.
-- `cuidado/` — guía de cuidado de tejidos.
-- `cambios/` — resumen de la política de cambios y devoluciones.
-- `preguntas-frecuentes/` — consultas habituales.
-- `contacto/` — canales de contacto.
-- `assets/css/styles.css` — identidad visual y responsive.
-- `assets/js/main.js` — navegación móvil.
+- `coleccion/` — seis piezas conceptuales.
+- `estudio/` — concepto y principios.
+- `materiales/` — dirección material y paleta.
+- `cuidados/` — recomendaciones generales.
+- `contacto/` — información del proyecto.
+- `assets/css/hebra.css` — sistema visual y responsive.
+- `assets/js/hebra.js` — navegación móvil.
 
-## Próximos pasos
+## Publicación
 
-1. Revisar fotografía y recursos originales de la marca.
-2. Reemplazar las composiciones gráficas provisionales por imágenes reales.
-3. Construir fichas de producto con fotografías, descripciones y datos vigentes.
-4. Revisar políticas de cambios y devoluciones en su versión oficial.
-5. Validar navegación y versión móvil antes de conectar cualquier funcionalidad de tienda.
-
-La tienda oficial continúa en https://schefferlii.com/ y no se modifica desde este repositorio.
+Sitio estático HTML, CSS y JavaScript. No requiere build ni dependencias de Node. Puede publicarse con GitHub Pages desde la raíz de la rama principal.
