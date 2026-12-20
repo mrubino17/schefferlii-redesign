@@ -1,30 +1,33 @@
-# Schefferlii — Rediseño
+# Schefferlii — Rediseño bilingüe
 
-Prototipo visual independiente para explorar una evolución de la tienda Schefferlii. El objetivo es conservar su identidad artesanal y hacer que la experiencia se sienta más cuidada, clara y editorial.
+Prototipo de rediseño para Schefferlii, conservando su identidad handmade y el universo de tejidos de punto y crochet. La propuesta mejora la presentación visual, organiza la navegación comercial por categorías y suma una experiencia en español e inglés.
 
-## Estado
+## Idiomas
 
-Primera estructura visual creada. Todavía no es una tienda funcional: no procesa pedidos, no tiene carrito ni sincronización con WooCommerce. Los enlaces comerciales apuntan temporalmente al sitio oficial.
+- Español: raíz del sitio (`/`).
+- English: `/en/`.
+- Selector ES / EN en la cabecera de las páginas principales e informativas.
 
 ## Estructura
 
-- `index.html` — portada.
-- `tienda/` — índice de categorías.
-- `nosotras/` — historia e inspiración.
-- `envios/` — información nacional e internacional.
-- `cuidado/` — guía de cuidado de tejidos.
-- `cambios/` — resumen de la política de cambios y devoluciones.
-- `preguntas-frecuentes/` — consultas habituales.
-- `contacto/` — canales de contacto.
-- `assets/css/styles.css` — identidad visual y responsive.
-- `assets/js/main.js` — navegación móvil.
+- `index.html` — portada en español.
+- `en/index.html` — homepage in English.
+- `coleccion/` y `en/coleccion/` — categorías / product categories.
+- `estudio/` y `en/estudio/` — sobre nosotras / about us.
+- `envios/` y `en/envios/` — información de envíos / shipping.
+- `cambios/` y `en/cambios/` — políticas de cambio / returns policy.
+- `cuidados/` y `en/cuidados/` — lavado y cuidado / wash & care.
+- `materiales/` y `en/materiales/` — materiales / materials.
+- `contacto/` y `en/contacto/` — contacto / contact.
+- `assets/css/schefferlii.css` — estilos responsive del prototipo.
+- `assets/js/schefferlii.js` — navegación móvil.
 
-## Próximos pasos
+## Categorías
 
-1. Revisar fotografía y recursos originales de la marca.
-2. Reemplazar las composiciones gráficas provisionales por imágenes reales.
-3. Construir fichas de producto con fotografías, descripciones y datos vigentes.
-4. Revisar políticas de cambios y devoluciones en su versión oficial.
-5. Validar navegación y versión móvil antes de conectar cualquier funcionalidad de tienda.
+Sweaters & sacos, chalecos, ponchos, blusas & tops, vestidos & sets, faldas/shorts/pantalones, accesorios y deco. La arquitectura toma como referencia la organización de categorías de la tienda original.
 
-La tienda oficial continúa en https://schefferlii.com/ y no se modifica desde este repositorio.
+## Alcance y validación
+
+Este repositorio contiene un prototipo estático. No procesa pedidos ni pagos, y no dispone de inventario, precios o carrito funcional. Las imágenes actuales son referencias temporales de Unsplash y deben sustituirse por fotografía de producto autorizada antes de publicar una versión comercial. Las páginas de envíos y cambios son estructuras preparadas para incorporar las condiciones reales de la marca; no constituyen políticas comerciales vigentes.
+
+El sitio original de Schefferlii no se modifica desde este repositorio.
