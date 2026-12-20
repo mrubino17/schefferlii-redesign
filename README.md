@@ -30,4 +30,4 @@ Sweaters & sacos, chalecos, ponchos, blusas & tops, vestidos & sets, faldas/shor
 
 Este repositorio contiene un prototipo estático. No procesa pedidos ni pagos, y no dispone de inventario, precios o carrito funcional. Las imágenes actuales son referencias temporales de Unsplash y deben sustituirse por fotografía de producto autorizada antes de publicar una versión comercial. Las páginas de envíos y cambios son estructuras preparadas para incorporar las condiciones reales de la marca; no constituyen políticas comerciales vigentes.
 
-El sitio original de HEBRA no se modifica desde este repositorio.
+HEBRA es una identidad de marca conceptual desarrollada para este prototipo independiente.
