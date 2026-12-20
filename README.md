@@ -19,8 +19,8 @@ Prototipo de rediseño para Schefferlii, conservando su identidad handmade y el 
 - `cuidados/` y `en/cuidados/` — lavado y cuidado / wash & care.
 - `materiales/` y `en/materiales/` — materiales / materials.
 - `contacto/` y `en/contacto/` — contacto / contact.
-- `assets/css/hebra.css` — estilos responsive del prototipo.
-- `assets/js/hebra.js` — navegación móvil.
+- `assets/css/schefferlii.css` — estilos responsive del prototipo.
+- `assets/js/schefferlii.js` — navegación móvil.
 
 ## Categorías
 
