@@ -1,6 +1,6 @@
-# Schefferlii — Rediseño bilingüe
+# HEBRA — Rediseño bilingüe
 
-Prototipo de rediseño para Schefferlii, conservando su identidad handmade y el universo de tejidos de punto y crochet. La propuesta mejora la presentación visual, organiza la navegación comercial por categorías y suma una experiencia en español e inglés.
+Prototipo de rediseño para HEBRA, conservando su identidad handmade y el universo de tejidos de punto y crochet. La propuesta mejora la presentación visual, organiza la navegación comercial por categorías y suma una experiencia en español e inglés.
 
 ## Idiomas
 
@@ -19,8 +19,8 @@ Prototipo de rediseño para Schefferlii, conservando su identidad handmade y el 
 - `cuidados/` y `en/cuidados/` — lavado y cuidado / wash & care.
 - `materiales/` y `en/materiales/` — materiales / materials.
 - `contacto/` y `en/contacto/` — contacto / contact.
-- `assets/css/schefferlii.css` — estilos responsive del prototipo.
-- `assets/js/schefferlii.js` — navegación móvil.
+- `assets/css/hebra.css` — estilos responsive del prototipo.
+- `assets/js/hebra.js` — navegación móvil.
 
 ## Categorías
 
@@ -30,4 +30,4 @@ Sweaters & sacos, chalecos, ponchos, blusas & tops, vestidos & sets, faldas/shor
 
 Este repositorio contiene un prototipo estático. No procesa pedidos ni pagos, y no dispone de inventario, precios o carrito funcional. Las imágenes actuales son referencias temporales de Unsplash y deben sustituirse por fotografía de producto autorizada antes de publicar una versión comercial. Las páginas de envíos y cambios son estructuras preparadas para incorporar las condiciones reales de la marca; no constituyen políticas comerciales vigentes.
 
-El sitio original de Schefferlii no se modifica desde este repositorio.
+El sitio original de HEBRA no se modifica desde este repositorio.
