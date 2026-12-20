@@ -1,33 +1,33 @@
-# HEBRA — Estudio de punto
+# HEBRA Handmade — Punto & crochet
 
-Identidad conceptual independiente desarrollada como demo de portfolio. HEBRA explora el universo del punto y los objetos textiles desde una dirección visual editorial, contemporánea y artesanal.
+HEBRA es una identidad conceptual independiente inspirada en la tienda original de Schefferlii. Esta demo conserva el eje handmade, el universo de punto y crochet y una arquitectura de tienda por categorías, con una presentación visual más clara y una navegación bilingüe.
 
-## Qué incluye
+## Idiomas
 
-- Portada editorial responsive.
-- Colección conceptual de seis piezas: Nudo, Trama, Sur, Orilla, Bruma y Raíz.
-- Páginas de estudio, materiales, cuidados y contacto.
-- Navegación móvil accesible.
-- Rutas anteriores redirigidas a las nuevas secciones.
-- Textos e identidad originales para HEBRA.
-
-## Estado del proyecto
-
-HEBRA es una marca conceptual y una demo de diseño web. Las seis piezas son exploraciones visuales, no productos disponibles para la venta. No hay carrito, checkout, inventario ni formularios conectados.
-
-Las fotografías se cargan desde Unsplash y se usan como referencias editoriales. Antes de una publicación comercial deberán sustituirse por fotografía propia con derechos y licencias verificados.
+- Español: raíz del sitio (`/`).
+- English: `/en/`.
+- Selector ES / EN disponible en la cabecera de las páginas principales e informativas.
 
 ## Estructura
 
-- `index.html` — portada.
-- `coleccion/` — seis piezas conceptuales.
-- `estudio/` — concepto y principios.
-- `materiales/` — dirección material y paleta.
-- `cuidados/` — recomendaciones generales.
-- `contacto/` — información del proyecto.
-- `assets/css/hebra.css` — sistema visual y responsive.
+- `index.html` — portada en español.
+- `en/index.html` — homepage in English.
+- `coleccion/` y `en/coleccion/` — categorías de productos / product categories.
+- `estudio/` y `en/estudio/` — sobre nosotras / about us.
+- `envios/` y `en/envios/` — información de envíos / shipping information.
+- `cambios/` y `en/cambios/` — políticas de cambio / returns policy.
+- `cuidados/` y `en/cuidados/` — lavado y cuidado / wash & care.
+- `materiales/` y `en/materiales/` — lenguaje visual de materiales / material direction.
+- `contacto/` y `en/contacto/` — contacto / contact.
+- `assets/css/hebra.css` — sistema visual responsive.
 - `assets/js/hebra.js` — navegación móvil.
 
-## Publicación
+## Categorías
 
-Sitio estático HTML, CSS y JavaScript. No requiere build ni dependencias de Node. Puede publicarse con GitHub Pages desde la raíz de la rama principal.
+Sweaters & sacos, chalecos, ponchos, blusas & tops, vestidos & sets, faldas/shorts/pantalones, accesorios y deco. La estructura toma como referencia la organización de la tienda Schefferlii.
+
+## Alcance de esta demo
+
+HEBRA es un concepto de portfolio, no una tienda operativa. No procesa pedidos ni pagos, y no dispone de inventario o carrito funcional. Las fotografías son referencias editoriales de Unsplash; deben reemplazarse por imágenes propias o debidamente licenciadas antes de un uso comercial. Las páginas de envíos y cambios son estructuras de contenido y no establecen condiciones comerciales reales.
+
+El proyecto no modifica el sitio original de Schefferlii.
