@@ -1,33 +1,33 @@
-# HEBRA Handmade — Punto & crochet
+# Schefferlii — Rediseño bilingüe
 
-HEBRA es una identidad conceptual independiente inspirada en la tienda original de Schefferlii. Esta demo conserva el eje handmade, el universo de punto y crochet y una arquitectura de tienda por categorías, con una presentación visual más clara y una navegación bilingüe.
+Prototipo de rediseño para Schefferlii, conservando su identidad handmade y el universo de tejidos de punto y crochet. La propuesta mejora la presentación visual, organiza la navegación comercial por categorías y suma una experiencia en español e inglés.
 
 ## Idiomas
 
 - Español: raíz del sitio (`/`).
 - English: `/en/`.
-- Selector ES / EN disponible en la cabecera de las páginas principales e informativas.
+- Selector ES / EN en la cabecera de las páginas principales e informativas.
 
 ## Estructura
 
 - `index.html` — portada en español.
 - `en/index.html` — homepage in English.
-- `coleccion/` y `en/coleccion/` — categorías de productos / product categories.
+- `coleccion/` y `en/coleccion/` — categorías / product categories.
 - `estudio/` y `en/estudio/` — sobre nosotras / about us.
-- `envios/` y `en/envios/` — información de envíos / shipping information.
+- `envios/` y `en/envios/` — información de envíos / shipping.
 - `cambios/` y `en/cambios/` — políticas de cambio / returns policy.
 - `cuidados/` y `en/cuidados/` — lavado y cuidado / wash & care.
-- `materiales/` y `en/materiales/` — lenguaje visual de materiales / material direction.
+- `materiales/` y `en/materiales/` — materiales / materials.
 - `contacto/` y `en/contacto/` — contacto / contact.
-- `assets/css/hebra.css` — sistema visual responsive.
+- `assets/css/hebra.css` — estilos responsive del prototipo.
 - `assets/js/hebra.js` — navegación móvil.
 
 ## Categorías
 
-Sweaters & sacos, chalecos, ponchos, blusas & tops, vestidos & sets, faldas/shorts/pantalones, accesorios y deco. La estructura toma como referencia la organización de la tienda Schefferlii.
+Sweaters & sacos, chalecos, ponchos, blusas & tops, vestidos & sets, faldas/shorts/pantalones, accesorios y deco. La arquitectura toma como referencia la organización de categorías de la tienda original.
 
-## Alcance de esta demo
+## Alcance y validación
 
-HEBRA es un concepto de portfolio, no una tienda operativa. No procesa pedidos ni pagos, y no dispone de inventario o carrito funcional. Las fotografías son referencias editoriales de Unsplash; deben reemplazarse por imágenes propias o debidamente licenciadas antes de un uso comercial. Las páginas de envíos y cambios son estructuras de contenido y no establecen condiciones comerciales reales.
+Este repositorio contiene un prototipo estático. No procesa pedidos ni pagos, y no dispone de inventario, precios o carrito funcional. Las imágenes actuales son referencias temporales de Unsplash y deben sustituirse por fotografía de producto autorizada antes de publicar una versión comercial. Las páginas de envíos y cambios son estructuras preparadas para incorporar las condiciones reales de la marca; no constituyen políticas comerciales vigentes.
 
-El proyecto no modifica el sitio original de Schefferlii.
+El sitio original de Schefferlii no se modifica desde este repositorio.
